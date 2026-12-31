@@ -1,18 +1,22 @@
 {
-    "latestVersion":  "1.0.2",
-    "minRequiredVersion":  "1.0.0",
-    "publishedAtUtc":  "2026-12-31T13:30:31Z",
-    "changelogSk":  [
-                        "Opravené a spoľahlivé mobilné notifikácie na Androide (aj na pozadí a pri automatickom prihlásení).",
-                        "Oznamy zo Správy sveta a plánovanej údržby teraz prichádzajú priamo ako notifikácia do telefónu.",
-                        "Nová diagnostika notifikácií vo Voľbách (okamžitá kontrola servera, test upozornenia a skratka na nastavenie batérie)."
-                    ],
-    "changelogEn":  [
-                        "Fixed and stabilized Android mobile notifications (including background polling and auto-login).",
-                        "World announcements and scheduled maintenance alerts are now delivered directly as phone notifications.",
-                        "Added notification diagnostics in Settings (instant server check, local test alert, and battery settings shortcut)."
-                    ],
-    "androidApkUrl":  "https://github.com/markub7b/castellan-releases/releases/download/v1.0.2/Castellan.apk",
-    "windowsDownloadUrl":  "https://github.com/markub7b/castellan-releases/releases/download/v1.0.2/Castellan-Windows.zip",
-    "releasePageUrl":  "https://github.com/markub7b/castellan-releases/releases/tag/v1.0.2"
+  "latestVersion": "1.1.0",
+  "minRequiredVersion": "1.0.0",
+  "publishedAtUtc": "2026-12-31T14:06:41Z",
+  "changelogSk": [
+    "Krajina sa mení s bratislavským časom servera. Od zlatého úsvitu až po svetlá v oknách hradov vidí celý svet rovnakú dennú dobu.",
+    "Nové textúry lúk, ciest, skál a prúdiacej vody dopĺňajú tiene a detaily sídiel z Blenderu vrátane Železnej bašty.",
+    "Ťukni na pochod na 2D alebo 3D mape a sleduj čas dopadu. Radar ťa prenesie ku ktorejkoľvek napadnutej dedine.",
+    "Rýchly výber vojska a upozornenie na nočný bonus pomôžu pri plánovaní. Sklad upozorní na zaplnenie pri 85 % a 98 %.",
+    "Po zmene Wi-Fi a mobilnej siete sa klient znova synchronizuje. Pre plynulejší pohyb smerom k 60 FPS sme oddelili animácie od prekresľovania krajiny."
+  ],
+  "changelogEn": [
+    "One server sky for everyone. Watch dawn, daylight, sunset and moonlight in Bratislava time, with castle windows glowing after dusk.",
+    "New meadow, road, rock and river textures accompany more detailed Blender renders of settlements and the Iron Bastion.",
+    "Select a march on either map for live timing. The attack radar takes you straight to any village under threat.",
+    "Quick troop selection, night bonus warnings and warehouse alerts at 85% and 98% help you plan ahead.",
+    "The client resyncs when you switch between Wi-Fi and mobile data. Separating moving markers from static terrain improves rendering toward our 60 FPS target."
+  ],
+  "androidApkUrl": "https://github.com/markub7b/castellan-releases/releases/download/v1.1.0/Castellan.apk",
+  "windowsDownloadUrl": "https://github.com/markub7b/castellan-releases/releases/download/v1.1.0/Castellan-Windows.zip",
+  "releasePageUrl": "https://github.com/markub7b/castellan-releases/releases/tag/v1.1.0"
 }
