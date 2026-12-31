@@ -1,18 +1,18 @@
 {
-    "latestVersion":  "1.0.1",
+    "latestVersion":  "1.0.2",
     "minRequiredVersion":  "1.0.0",
-    "publishedAtUtc":  "2026-12-31T13:09:20Z",
+    "publishedAtUtc":  "2026-12-31T13:30:31Z",
     "changelogSk":  [
-                        "Štítky nad dedinami v 3D aj 2D mape (názov dediny, vlastník, kmeň, body, Lúpežné tábory a Citadely).",
-                        "Oprava prázdneho tlačidla v hornej lište mapy a čistejšia horná lišta bez dvojitého okraja pri výreze displeja.",
-                        "Smerový kompas domov pri posune mapy, vzdialenosť a čas pochodu pri kliknutí na dedinu, informačné toasty a odznaky nočného bonusu / ochrany."
+                        "Opravené a spoľahlivé mobilné notifikácie na Androide (aj na pozadí a pri automatickom prihlásení).",
+                        "Oznamy zo Správy sveta a plánovanej údržby teraz prichádzajú priamo ako notifikácia do telefónu.",
+                        "Nová diagnostika notifikácií vo Voľbách (okamžitá kontrola servera, test upozornenia a skratka na nastavenie batérie)."
                     ],
     "changelogEn":  [
-                        "Village labels above settlements on both 3D and 2D maps (name, owner, tribe tag, points, Raider Camps, and Citadels).",
-                        "Fixed blank button in the top-left map bar and cleaned up the top Safe Area bar without double golden framing.",
-                        "Directional home compass when panning away, distance \u0026 march time on village tap, non-blocking action toasts, and compact night bonus / protection badges."
+                        "Fixed and stabilized Android mobile notifications (including background polling and auto-login).",
+                        "World announcements and scheduled maintenance alerts are now delivered directly as phone notifications.",
+                        "Added notification diagnostics in Settings (instant server check, local test alert, and battery settings shortcut)."
                     ],
-    "androidApkUrl":  "https://github.com/markub7b/castellan-releases/releases/download/v1.0.1/Castellan.apk",
-    "windowsDownloadUrl":  "https://github.com/markub7b/castellan-releases/releases/download/v1.0.1/Castellan-Windows.zip",
-    "releasePageUrl":  "https://github.com/markub7b/castellan-releases/releases/tag/v1.0.1"
+    "androidApkUrl":  "https://github.com/markub7b/castellan-releases/releases/download/v1.0.2/Castellan.apk",
+    "windowsDownloadUrl":  "https://github.com/markub7b/castellan-releases/releases/download/v1.0.2/Castellan-Windows.zip",
+    "releasePageUrl":  "https://github.com/markub7b/castellan-releases/releases/tag/v1.0.2"
 }
