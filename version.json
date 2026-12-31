@@ -1,16 +1,22 @@
 {
-  "latestVersion": "1.0.0",
-  "minRequiredVersion": "1.0.0",
-  "publishedAtUtc": "2026-12-31T13:45:00Z",
-  "changelogSk": [
-    "Prvé verejné vydanie Castellan: Realms of War (v1.0.0).",
-    "Nové animované intro, štúdiová úvodná obrazovka a mobilné notifikácie."
-  ],
-  "changelogEn": [
-    "Initial public release of Castellan: Realms of War (v1.0.0).",
-    "New animated intro, studio login screen, and mobile notifications."
-  ],
-  "androidApkUrl": "https://github.com/markub7b/castellan-releases/releases/latest/download/Castellan.apk",
-  "windowsDownloadUrl": "https://github.com/markub7b/castellan-releases/releases/latest/download/Castellan-Windows.zip",
-  "releasePageUrl": "https://github.com/markub7b/castellan-releases/releases/latest"
+    "latestVersion":  "1.0.0",
+    "minRequiredVersion":  "1.0.0",
+    "publishedAtUtc":  "2026-12-31T12:49:04Z",
+    "changelogSk":  [
+                        "Prvé verejné vydanie Castellan: Realms of War (v1.0.0).",
+                        "Vlastné animované intro, štúdiová prihlasovacia obrazovka a opravené tmavé vstupné polia na Androide.",
+                        "Skutočný fullscreen pod výrezom kamery, kompaktný mobilný HUD a 6-krokový interaktívny tutoriál.",
+                        "Stabilná 2D mapa sveta v režime Kontinent bez preblikávania, s riekami, pohoriami, citadelami a šípkami pochodov.",
+                        "Natívne mobilné notifikácie (Strážca hradieb pre Kastelánsky pas) a automatická kontrola aktualizácií cez GitHub Releases."
+                    ],
+    "changelogEn":  [
+                        "Initial public release of Castellan: Realms of War (v1.0.0).",
+                        "Custom animated intro, studio login screen, and fixed dark text inputs on Android.",
+                        "True edge-to-edge fullscreen under display cutouts, compact mobile HUD, and 6-step interactive tutorial.",
+                        "Flicker-free 2D Continent map with rivers, mountain ridges, citadels, diplomacy, and curved march arrows.",
+                        "Native mobile notifications (Wall Sentinel for Castellan Pass) and GitHub Releases auto-updater."
+                    ],
+    "androidApkUrl":  "https://github.com/markub7b/castellan-releases/releases/download/v1.0.0/Castellan.apk",
+    "windowsDownloadUrl":  "https://github.com/markub7b/castellan-releases/releases/download/v1.0.0/Castellan-Windows.zip",
+    "releasePageUrl":  "https://github.com/markub7b/castellan-releases/releases/tag/v1.0.0"
 }
