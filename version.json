@@ -1,22 +1,18 @@
 {
-    "latestVersion":  "1.0.0",
+    "latestVersion":  "1.0.1",
     "minRequiredVersion":  "1.0.0",
-    "publishedAtUtc":  "2026-12-31T12:49:04Z",
+    "publishedAtUtc":  "2026-12-31T13:09:20Z",
     "changelogSk":  [
-                        "Prvé verejné vydanie Castellan: Realms of War (v1.0.0).",
-                        "Vlastné animované intro, štúdiová prihlasovacia obrazovka a opravené tmavé vstupné polia na Androide.",
-                        "Skutočný fullscreen pod výrezom kamery, kompaktný mobilný HUD a 6-krokový interaktívny tutoriál.",
-                        "Stabilná 2D mapa sveta v režime Kontinent bez preblikávania, s riekami, pohoriami, citadelami a šípkami pochodov.",
-                        "Natívne mobilné notifikácie (Strážca hradieb pre Kastelánsky pas) a automatická kontrola aktualizácií cez GitHub Releases."
+                        "Štítky nad dedinami v 3D aj 2D mape (názov dediny, vlastník, kmeň, body, Lúpežné tábory a Citadely).",
+                        "Oprava prázdneho tlačidla v hornej lište mapy a čistejšia horná lišta bez dvojitého okraja pri výreze displeja.",
+                        "Smerový kompas domov pri posune mapy, vzdialenosť a čas pochodu pri kliknutí na dedinu, informačné toasty a odznaky nočného bonusu / ochrany."
                     ],
     "changelogEn":  [
-                        "Initial public release of Castellan: Realms of War (v1.0.0).",
-                        "Custom animated intro, studio login screen, and fixed dark text inputs on Android.",
-                        "True edge-to-edge fullscreen under display cutouts, compact mobile HUD, and 6-step interactive tutorial.",
-                        "Flicker-free 2D Continent map with rivers, mountain ridges, citadels, diplomacy, and curved march arrows.",
-                        "Native mobile notifications (Wall Sentinel for Castellan Pass) and GitHub Releases auto-updater."
+                        "Village labels above settlements on both 3D and 2D maps (name, owner, tribe tag, points, Raider Camps, and Citadels).",
+                        "Fixed blank button in the top-left map bar and cleaned up the top Safe Area bar without double golden framing.",
+                        "Directional home compass when panning away, distance \u0026 march time on village tap, non-blocking action toasts, and compact night bonus / protection badges."
                     ],
-    "androidApkUrl":  "https://github.com/markub7b/castellan-releases/releases/download/v1.0.0/Castellan.apk",
-    "windowsDownloadUrl":  "https://github.com/markub7b/castellan-releases/releases/download/v1.0.0/Castellan-Windows.zip",
-    "releasePageUrl":  "https://github.com/markub7b/castellan-releases/releases/tag/v1.0.0"
+    "androidApkUrl":  "https://github.com/markub7b/castellan-releases/releases/download/v1.0.1/Castellan.apk",
+    "windowsDownloadUrl":  "https://github.com/markub7b/castellan-releases/releases/download/v1.0.1/Castellan-Windows.zip",
+    "releasePageUrl":  "https://github.com/markub7b/castellan-releases/releases/tag/v1.0.1"
 }
