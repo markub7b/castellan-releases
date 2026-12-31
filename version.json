@@ -1,0 +1,16 @@
+{
+  "latestVersion": "1.0.0",
+  "minRequiredVersion": "1.0.0",
+  "publishedAtUtc": "2026-12-31T13:45:00Z",
+  "changelogSk": [
+    "Prvé verejné vydanie Castellan: Realms of War (v1.0.0).",
+    "Nové animované intro, štúdiová úvodná obrazovka a mobilné notifikácie."
+  ],
+  "changelogEn": [
+    "Initial public release of Castellan: Realms of War (v1.0.0).",
+    "New animated intro, studio login screen, and mobile notifications."
+  ],
+  "androidApkUrl": "https://github.com/markub7b/castellan-releases/releases/latest/download/Castellan.apk",
+  "windowsDownloadUrl": "https://github.com/markub7b/castellan-releases/releases/latest/download/Castellan-Windows.zip",
+  "releasePageUrl": "https://github.com/markub7b/castellan-releases/releases/latest"
+}
