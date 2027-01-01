@@ -1,22 +1,22 @@
 {
-  "latestVersion": "1.2.0",
-  "minRequiredVersion": "1.0.0",
-  "publishedAtUtc": "2027-01-01T09:26:33Z",
-  "changelogSk": [
-    "Nový prepínateľný vizuálny režim TW2 Klasik (2D) prináša ilustrovanú 2D mapu a klasický grafický pohľad dovnútra dediny. Štýl prepneš vo Voľbách bez reštartu.",
-    "Opravená zamrznutá produkcia dreva a baní. Ťažba začína už na úrovni 0 a zlomky surovín sa zachovajú aj pri častom obnovovaní.",
-    "Farmiť barbarské dediny a lúpežné tábory môžeš už od 1 jednotky. Pozvánky do kmeňa môžeš poslať aj priamo z mapy.",
-    "Opravy pre Windows PC zahŕňajú priame pripísanie testovacích Zlatiek, čitateľné tlačidlá Farm A / Farm B / Čistenie aj celú obrazovku cez Alt+Enter a nastavenie rozlíšenia vo Voľbách.",
-    "Jasnejšie popisy úlohy Preskúmaj sídlo a odmeny Pobočníka farmenia."
-  ],
-  "changelogEn": [
-    "New TW2 Classic (2D) mode with an illustrated map and a classic village view. Switch styles in Settings without restarting.",
-    "Fixed stalled wood and mine production. Gathering now starts at level 0 and fractional resources are preserved across frequent refreshes.",
-    "Attack barbarian villages and raider camps with just one unit. Invite players to your tribe directly from the map.",
-    "Windows fixes include direct test Gold credits, readable Farm A / Farm B / Clear buttons and full screen with Alt+Enter and resolution controls in Settings.",
-    "Clearer guidance for scouting a settlement and using the Farming Assistant reward."
-  ],
-  "androidApkUrl": "https://github.com/markub7b/castellan-releases/releases/download/v1.2.0/Castellan.apk",
-  "windowsDownloadUrl": "https://github.com/markub7b/castellan-releases/releases/download/v1.2.0/Castellan-Windows.zip",
-  "releasePageUrl": "https://github.com/markub7b/castellan-releases/releases/tag/v1.2.0"
+    "latestVersion":  "1.2.1",
+    "minRequiredVersion":  "1.0.0",
+    "publishedAtUtc":  "2027-01-01T10:25:37Z",
+    "changelogSk":  [
+                        "Zamknutie celej hry na sirku (Landscape Only) pre Android aj PC.",
+                        "Kompletny TW2 Klasik (2D) wood-bronze-slate HUD: horna lista s erbom, zbalitelny pasik 13 jednotiek, dynamicka lava a prava lista front, nizky spodny dok s 10 rucne malovanymi ikonami.",
+                        "Lave split-screen okna pre Hlavnu budovu (4xN karty budov, info modal, poradca) a Informacie o dedine (tabulka casov pochodu jednotiek).",
+                        "Nova rucne malovana 2D panorama dediny (2048x1152) s kalibrovanymi pilulkami budov a nove rucne malovane 2D mapove sprity (luka, dediny t1-t5, barbari, lupezny tabor, citadela, zelezna basta, lesy, skaly, polia, most).",
+                        "Oprava chyby prekryvania/vypalovania starych stitkov mapy a dediny na oknach (2D camera SolidColor clear) a vypnutie velkeho tyrkysoveho kruhu strážnej veze v zaklade."
+                    ],
+    "changelogEn":  [
+                        "Locked the game to Landscape Only (LandscapeLeft/Right) on Android and PC.",
+                        "Complete TW2 Classic (2D) wood-bronze-slate HUD: top bar with protruding bronze crest, collapsible 13-unit strip, dynamic left and right queue rails, sleek bottom dock with 10 hand-painted icons.",
+                        "Left split-screen panels for Headquarters (4xN building cards, info modal, advisor bubble) and Village Info (horizontal unit travel time table).",
+                        "New hand-painted 2D village panorama (2048x1152) with calibrated building pills and hand-painted 2D map sprites (seamless meadow, villages t1-t5, barbarian, raider camp, citadel, iron bastion, forests, rocks, wheat fields, bridge).",
+                        "Fixed 2D ghost-frame label overlap across open windows (SolidColor camera clear) and disabled the large watchtower circle by default."
+                    ],
+    "androidApkUrl":  "https://github.com/markub7b/castellan-releases/releases/download/v1.2.1/Castellan.apk",
+    "windowsDownloadUrl":  "https://github.com/markub7b/castellan-releases/releases/download/v1.2.1/Castellan-Windows.zip",
+    "releasePageUrl":  "https://github.com/markub7b/castellan-releases/releases/tag/v1.2.1"
 }
