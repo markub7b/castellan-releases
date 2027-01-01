@@ -1,14 +1,22 @@
 {
-    "latestVersion":  "1.2.6",
-    "minRequiredVersion":  "1.0.0",
-    "publishedAtUtc":  "2027-01-01T13:13:26Z",
-    "changelogSk":  [
-                        "Pridaný dvojkrokový systém útoku a podpory s oknom Poslať armádu: presný manuálny výber počtu každého typu jednotky, rýchle tlačidlo Všetky jednotky, živý výpočet času pochodu a nosnosti koristi; opravený kontrast hlášok a celé čísla surovín v hornej lište."
-                    ],
-    "changelogEn":  [
-                        "Added a two-step attack and support flow with the Send army window: exact manual count selection per unit type, quick All units button, live travel time and carry capacity calculation; fixed toast contrast and whole-number resources in the top bar."
-                    ],
-    "androidApkUrl":  "https://github.com/markub7b/castellan-releases/releases/download/v1.2.6/Castellan.apk",
-    "windowsDownloadUrl":  "https://github.com/markub7b/castellan-releases/releases/download/v1.2.6/Castellan-Windows.zip",
-    "releasePageUrl":  "https://github.com/markub7b/castellan-releases/releases/tag/v1.2.6"
+  "latestVersion": "1.2.7",
+  "minRequiredVersion": "1.0.0",
+  "publishedAtUtc": "2027-01-01T14:35:59Z",
+  "changelogSk": [
+    "Posúvateľná lišta skratiek s popismi, hráčske a kmeňové rebríčky a priamy vstup do kmeňového fóra.",
+    "Nastavenia kmeňa zahŕňajú erb, trojznakovú skratku, pravidlá prijatia, bodové minimum a schvaľovanie prihlášok.",
+    "V inventári aktivuješ Prosperitu, Pivnicu (+50 % skladu), Dominanciu a posilnenia baní na sedem dní. HUD zobrazuje odpočty a ekonomické budovy rozpis bonusov.",
+    "Kompaktnejšie okno Poslať armádu, pevné ľavé ikony, čitateľnejšie vstupy a ochrana pred otvorením klávesnice počas posúvania.",
+    "Plynulejšie prelínanie maľovanej vody, peny, dymu a ohňa, tieň mosta a rýchlejšia animácia prúdu na mape."
+  ],
+  "changelogEn": [
+    "Scrollable labeled shortcuts, player and tribe rankings, and direct access to the tribe forum.",
+    "Tribe settings include a crest, three-character tag, admission modes, minimum points and application review.",
+    "Activate seven-day Prosperity, Cellar (+50% storage), Dominance and mine boosts in inventory. The HUD shows remaining time and economic buildings show bonuses.",
+    "A compact army dispatch panel, anchored side buttons, legible inputs and touch guards for scrolling.",
+    "Smoother painted water, foam, smoke and fire transitions, bridge shadows and animated map currents."
+  ],
+  "androidApkUrl": "https://github.com/markub7b/castellan-releases/releases/download/v1.2.7/Castellan.apk",
+  "windowsDownloadUrl": "https://github.com/markub7b/castellan-releases/releases/download/v1.2.7/Castellan-Windows.zip",
+  "releasePageUrl": "https://github.com/markub7b/castellan-releases/releases/tag/v1.2.7"
 }
