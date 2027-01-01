@@ -1,20 +1,14 @@
 {
-    "latestVersion":  "1.2.3",
+    "latestVersion":  "1.2.4",
     "minRequiredVersion":  "1.0.0",
-    "publishedAtUtc":  "2027-01-01T11:51:21Z",
+    "publishedAtUtc":  "2027-01-01T12:11:42Z",
     "changelogSk":  [
-                        "Postupna vystavba a realne parcely v 2D dedine: Akademia a Sien radov presunute na pevnu zem mimo vodopadu, prazdne parcely (ur. 0), drevene lesenie pri stavbe a hotove budovy od ur. 1.",
-                        "Zretelne 8-snimkove sprite-sheet animacie: vodopad (11 FPS), tecuca rieka a jazierko (8-9 FPS) s pohupujucou sa lodkou, dym z kominov (7.5-8.5 FPS) a plynulo krutiace sa kridla mlyna (27 deg/s).",
-                        "Definitivna oprava smykania podkladovej travy na 2D mape sveta pri priblizovani a oddialovani (ukotvenie dlazdic cisto do svetovych suradnic) + zrychleny tok rieky.",
-                        "Oprava 4 chyb z testovania: synchronizovane ceny v Obchode (ziadne Cena sa zmenila), presne dovody zlyhania stavby s plavajucim toastom bez posuvania HUDu, opravene zatvaracie tlacidlo (x) a styling okna Budovy, a opravene prekryvanie riadkov v Informaciach o dedine."
+                        "Pridaná možnosť premenovať vlastnú alebo čerstvo dobytú dedinu (ikona ceruzky v hornej lište, v Informáciách o dedine aj v Hlavnej budove) s okamžitou synchronizáciou na mape sveta a v prehľadoch."
                     ],
     "changelogEn":  [
-                        "Progressive building plots in 2D village: Academy and Hall of Orders moved onto solid ground away from the waterfall, with empty staked plots (lvl 0), timber scaffolding during construction, and painted buildings from lvl 1+.",
-                        "High-visibility 8-frame sprite-sheet animations: waterfall (11 FPS), flowing river and pond (8-9 FPS) with bobbing boat ripple, chimney smoke (7.5-8.5 FPS), and continuous windmill sails rotation (27 deg/s).",
-                        "Definitive fix for 2D world map background grass sliding during zoom (tiles strictly anchored in world coordinates) plus faster visible river flow.",
-                        "Fixed 4 tested bugs: synced Shop prices (eliminating Price changed), specific build failure reasons with floating non-shifting toast overlay, fixed Buildings close button (x) and parchment styling, and fixed overlapping rows in Village Info."
+                        "Added the ability to rename your own or newly conquered villages (pencil icon in the top bar, Village Info, and Headquarters) with instant world map and overview synchronization."
                     ],
-    "androidApkUrl":  "https://github.com/markub7b/castellan-releases/releases/download/v1.2.3/Castellan.apk",
-    "windowsDownloadUrl":  "https://github.com/markub7b/castellan-releases/releases/download/v1.2.3/Castellan-Windows.zip",
-    "releasePageUrl":  "https://github.com/markub7b/castellan-releases/releases/tag/v1.2.3"
+    "androidApkUrl":  "https://github.com/markub7b/castellan-releases/releases/download/v1.2.4/Castellan.apk",
+    "windowsDownloadUrl":  "https://github.com/markub7b/castellan-releases/releases/download/v1.2.4/Castellan-Windows.zip",
+    "releasePageUrl":  "https://github.com/markub7b/castellan-releases/releases/tag/v1.2.4"
 }
