@@ -1,20 +1,14 @@
 {
-    "latestVersion":  "1.2.5",
+    "latestVersion":  "1.2.6",
     "minRequiredVersion":  "1.0.0",
-    "publishedAtUtc":  "2027-01-01T12:48:27Z",
+    "publishedAtUtc":  "2027-01-01T13:13:26Z",
     "changelogSk":  [
-                        "Oprava výpadkov pripojenia a hlášky \u0027Server je nedostupný\u0027 pri dokončení stavieb (00:00:00): zavedený bez-zámkový read-only režim na serveri, bezpečné opakovanie transakcií pri súbehu, advisory lock pre Rád Zakladateľov a odolnejšie spracovanie úloh na pozadí.",
-                        "Posilnené Kestrel a Caddy proxy (dlhší keep-alive, transport timeouty), zvýšený rate limit a opravená Redis degradácia bez pádov.",
-                        "Odolný klient: single-flight refresh s exponenciálnym odstupom po 00:00:00, automatický 3× tichý retry (0,5 s → 1,5 s → 3 s) na prechodné chyby/502/503/504, obnova spojenia po návrate aplikácie z pozadia a presné rozlišovanie chýb (400/401/403/409/429/500/JSON).",
-                        "Opravené zalamovanie časovača 00:00:00 v pravom bočnom paneli front (B | R | M) a zablokovanie zbytočného zrýchlenia už končiacej stavby."
+                        "Pridaný dvojkrokový systém útoku a podpory s oknom Poslať armádu: presný manuálny výber počtu každého typu jednotky, rýchle tlačidlo Všetky jednotky, živý výpočet času pochodu a nosnosti koristi; opravený kontrast hlášok a celé čísla surovín v hornej lište."
                     ],
     "changelogEn":  [
-                        "Fixed connection drops and false \u0027Server unavailable\u0027 errors on building completion (00:00:00): added lock-free server read-only path, deadlock/concurrency retries, advisory lock for Founders Order, and resilient background worker loops.",
-                        "Hardened Kestrel and Caddy proxy (longer keep-alive, transport timeouts), raised API rate limits, and added short fail-open Redis timeouts.",
-                        "Resilient client networking: single-flight refresh with exponential backoff past 00:00:00, automatic 3x silent retry (0.5s -\u003e 1.5s -\u003e 3s) for transient errors/502/503/504, seamless reconnect on app resume, and accurate error classification (400/401/403/409/429/500/JSON).",
-                        "Fixed wrapping of the 00:00:00 timer in the right-hand queue rail (B | R | M) and prevented doomed rush requests on finishing buildings."
+                        "Added a two-step attack and support flow with the Send army window: exact manual count selection per unit type, quick All units button, live travel time and carry capacity calculation; fixed toast contrast and whole-number resources in the top bar."
                     ],
-    "androidApkUrl":  "https://github.com/markub7b/castellan-releases/releases/download/v1.2.5/Castellan.apk",
-    "windowsDownloadUrl":  "https://github.com/markub7b/castellan-releases/releases/download/v1.2.5/Castellan-Windows.zip",
-    "releasePageUrl":  "https://github.com/markub7b/castellan-releases/releases/tag/v1.2.5"
+    "androidApkUrl":  "https://github.com/markub7b/castellan-releases/releases/download/v1.2.6/Castellan.apk",
+    "windowsDownloadUrl":  "https://github.com/markub7b/castellan-releases/releases/download/v1.2.6/Castellan-Windows.zip",
+    "releasePageUrl":  "https://github.com/markub7b/castellan-releases/releases/tag/v1.2.6"
 }
