@@ -1,20 +1,16 @@
 {
-  "latestVersion": "1.2.8",
-  "minRequiredVersion": "1.0.0",
-  "publishedAtUtc": "2027-01-01T15:33:55Z",
-  "changelogSk": [
-    "Nad spodnou lištou nájdeš vysúvací panel s 12 skratkami, názvami a odznakmi. Otvoríš ho tlačidlom vľavo dole.",
-    "Rozhranie dostalo 16 nových maľovaných ikon, pergamenové okná a bronzové tlačidlá.",
-    "V nastaveniach kmeňa sú erb, názov, skratka a pravidlá prijímania spolu na jednej karte.",
-    "Pri prvom spustení po aktualizácii sa zapne maľované 2D zobrazenie. Ďalšiu voľbu režimu si hra zapamätá."
-  ],
-  "changelogEn": [
-    "The expandable panel above the bottom bar contains 12 labeled shortcuts with badges. Use the bottom-left menu button to open it.",
-    "The interface features 16 new painted icons, parchment panels and bronze buttons.",
-    "Tribe settings group the crest, name, tag and admission rules on one card.",
-    "The first launch after this update opens the painted 2D view. The game remembers subsequent display preferences."
-  ],
-  "androidApkUrl": "https://github.com/markub7b/castellan-releases/releases/download/v1.2.8/Castellan.apk",
-  "windowsDownloadUrl": "https://github.com/markub7b/castellan-releases/releases/download/v1.2.8/Castellan-Windows.zip",
-  "releasePageUrl": "https://github.com/markub7b/castellan-releases/releases/tag/v1.2.8"
+    "latestVersion":  "1.2.9",
+    "minRequiredVersion":  "1.0.0",
+    "publishedAtUtc":  "2027-01-01T15:55:45Z",
+    "changelogSk":  [
+                        "Zjednotený spodný panel: odstránená druhá kompaktná lišta ikon — zostal iba jeden vysúvací panel s 12 skratkami otváraný tlačidlom s troma čiarami vľavo dole.",
+                        "Viac miesta na hranie a pohyb po mape: spodný stred obrazovky je úplne priehľadný a priechodný pre dotyky a posúvanie mapy; panel sa predvolene spúšťa zbalený a na tlačidle menu zobrazuje celkový odznak upozornení."
+                    ],
+    "changelogEn":  [
+                        "Unified bottom navigation: removed the duplicate compact icon bar — only the single expandable 12-shortcut panel toggled by the bottom-left three-bar button remains.",
+                        "More space to play and pan the map: the bottom center is now fully transparent and pass-through for map gestures; the panel starts collapsed by default and shows a combined notification badge on the menu button."
+                    ],
+    "androidApkUrl":  "https://github.com/markub7b/castellan-releases/releases/download/v1.2.9/Castellan.apk",
+    "windowsDownloadUrl":  "https://github.com/markub7b/castellan-releases/releases/download/v1.2.9/Castellan-Windows.zip",
+    "releasePageUrl":  "https://github.com/markub7b/castellan-releases/releases/tag/v1.2.9"
 }
