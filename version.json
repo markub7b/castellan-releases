@@ -1,22 +1,18 @@
 {
-    "latestVersion":  "1.2.1",
+    "latestVersion":  "1.2.2",
     "minRequiredVersion":  "1.0.0",
-    "publishedAtUtc":  "2027-01-01T10:59:15Z",
+    "publishedAtUtc":  "2027-01-01T11:23:51Z",
     "changelogSk":  [
-                        "Zamknutie celej hry na sirku (Landscape Only) pre Android aj PC.",
-                        "Kompletny TW2 dizajn vsetkych okien: split-screen Hlavna budova s olivovym popoverom (body, produkcia, naklady), kompaktne Kasarne/budovy bez bielych boxov a milisekund, Informacie o dedine (Vseobecne + Prikazy s filtrami), split-screen Obchod a celoobrazovkovy Prehlad/Jednotky.",
-                        "Zive 2D animacie v dedine: retusovane a otacajuce sa kridla mlyna (WindmillRotator), tecuci vodopad s penou a riekou, kruhy okolo lodky, stupajuci dym z kominov a vlajuce zastavy.",
-                        "Opravena 2D mapa sveta: 0 ruzovo-fialovych lemov na lesoch a skalach (strict defringe), kolmy kamenny most cez rieku, ploche izometricke policka, opraveny duplicitny vypis bodov v stitkoch, jemne bodkovane hranice provincii a 2-stlpcovy hover tooltip dediny.",
-                        "Odstranene duplicitne mapove listy a bezpecne posunute pilulky budov mimo lavy/pravy panel; oprava 2D ghosting chyby (SolidColor camera clear)."
+                        "Nove rucne malovane obrazkove (sprite-sheet) animacie v dedine aj na mape: plynulo sa otacajuce kridla mlyna bez dvojiteho podkladu, animovany vodopad a tecuca rieka, malovany dym z kominov, ohnisko v Nadvori a Lupeznom tabore a vlajuce zastavy.",
+                        "Opravene rozmiestnenie piluliek budov v dedine pri otvorenom okne Hlavnej budovy (uz sa neposuvaju mimo budov ani nevznika dvojite + +).",
+                        "Vylepsena 2D mapa sveta: rucne malovana rieka a klenuty kamenny most, skalne brala a vysoko citatelne zlatobiele stitky dedin s ciernym obrysom."
                     ],
     "changelogEn":  [
-                        "Locked the entire game to Landscape Only (LandscapeLeft/Right) on Android and PC.",
-                        "Complete TW2 window design system: split-screen Headquarters with olive popover (points, production, costs), compact Barracks/buildings without white boxes or milliseconds, Village Info (General + Commands with filters), split-screen Shop, and full-width Overview/Units.",
-                        "Living 2D village animations: retouched spinning windmill sails (WindmillRotator), animated waterfall mist and flowing stream shimmer, boat ripples, rising chimney smoke, and fluttering pennants.",
-                        "Perfected 2D world map: zero magenta halos on forests and rocks (strict defringe), bank-to-bank perpendicular stone bridge, flat isometric golden crop fields, fixed duplicate points in village labels, soft dotted province borders with corner dots, and 2-column village hover tooltip.",
-                        "Removed duplicate map toolbars, clamped village pills inside safe HUD margins, and fixed 2D frame ghosting (SolidColor camera clear)."
+                        "New hand-painted sprite-sheet animations in the village and on the map: smoothly spinning windmill sails with no double blades, animated waterfall and flowing river, painted chimney smoke, campfires in the Rally Point and Raider Camps, and waving Keep pennant.",
+                        "Fixed village building pills drifting when the Headquarters split-screen panel is open (anchored directly to panorama coordinates, fixing double + + overlap).",
+                        "Upgraded 2D world map: hand-painted seamless river ribbon and arched stone bridge, limestone rock crags, +15% larger settlements, and high-contrast gold/white village labels with crisp dark outline."
                     ],
-    "androidApkUrl":  "https://github.com/markub7b/castellan-releases/releases/download/v1.2.1/Castellan.apk",
-    "windowsDownloadUrl":  "https://github.com/markub7b/castellan-releases/releases/download/v1.2.1/Castellan-Windows.zip",
-    "releasePageUrl":  "https://github.com/markub7b/castellan-releases/releases/tag/v1.2.1"
+    "androidApkUrl":  "https://github.com/markub7b/castellan-releases/releases/download/v1.2.2/Castellan.apk",
+    "windowsDownloadUrl":  "https://github.com/markub7b/castellan-releases/releases/download/v1.2.2/Castellan-Windows.zip",
+    "releasePageUrl":  "https://github.com/markub7b/castellan-releases/releases/tag/v1.2.2"
 }
